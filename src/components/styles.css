@@ -1,0 +1,136 @@
+body{
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: lightcoral;
+    margin-top: 180px;
+}
+header{
+    background-color: #222;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+nav a{
+  text-decoration: none;
+  margin: 0px 20px;
+  display: inline-block;
+  background-color: dodgerblue;
+  color: black;
+  padding: 4px;
+  border-radius: 5px;
+}
+#user-display {
+  position: absolute;
+  right: 70px;
+  top: 20px;
+  font-weight: bold;
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: #222;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+.content {
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 50px;
+  background: linear-gradient(to right, #ff8a00, #e52e71);
+  color: white;
+  border: 5px solid black;
+  width: 80%;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  background-color: white;
+  color: #e52e71;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.highlights {
+  background: rgb(246, 206, 5);
+  padding: 30px;
+  margin: 60px auto;
+  width: 80%;
+  text-align: center;
+  border-radius: 12px;
+  border: 5px solid black;
+  margin-bottom: 120px;
+}
+
+.highlights h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.highlights ul {
+  list-style: none;
+}
+
+.highlights ul li {
+  font-size: 20px;
+  padding: 8px 0;
+}
+.products {
+  width: 80%;
+  margin: 40px auto;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap; 
+}
+.product {
+  width: 220px;
+  background: rgb(204, 15, 78);
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.product img {
+  width: 100%;
+  height: 140px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+.product h3,p{
+  color: wheat;
+}
+button {
+  background-color: maroon;
+  border: none;
+  color: white;
+  padding: 10px;
+  margin-top: auto;  
+  border-radius: 5px;
+  cursor: pointer;
+}
+.logout-btn {
+    background-color: rgb(30, 144, 255);
+    color: black;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    border: none;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background-color: #B00000;
+}
